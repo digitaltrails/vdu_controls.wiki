@@ -1,5 +1,3 @@
-### Semi-Automatic Brightness Adjustment by Geolocation
-
 In versions 2.4, the _ambient-light-level_ slider has been combined with an estimate of local solar-illumination to achieve **semi-automatic brightness control** throughout the day. Adjusting the slider sets the ratio between indoor-illumination and outdoor solar-illumination. Should circumstances change, adjusting the slider updates the ratio.   (Solar-illumination is estimated for a  location by using the local date-time to determine sun-angle, and from that, estimates for illumination, and air-mass.)  
 
 Each display's brightness is periodically updated by matching the estimated indoor-illumination against each display's custom _lux-brightness-response profile_.    
